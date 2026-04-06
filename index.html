@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa Mental de App de Delivery</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://gojs.net/latest/release/go.js"></script>
+</head>
+
+<body>
+    <h1>Mapa Mental: de la percepcion del usuario de sistemas</h1>
+    <p>Haz click en el boton para alternar entre el modelo mental y el modelo conceptual del sistema de Delivery</p>
+    <div id="controls">
+        <button id="toggleButton">Ver Modelo Conceptual del Sistema</button>
+
+        <div class="legend">
+            <div class="legend-item">
+                <div class="color-box user-color"></div>
+                <span>Modelo mental del usuario</span>
+            </div>
+            <div class="legend-item">
+                <div class="color-box system-color"></div>
+                <span>Modelo conceptual del sistema</span>
+            </div>
+        </div>
+    </div>
+    <div id="diagram-container"></div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+
